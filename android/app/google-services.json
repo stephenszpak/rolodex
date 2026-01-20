@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "1052935113890",
+    "project_id": "rolodex-62a46",
+    "storage_bucket": "rolodex-62a46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1052935113890:android:cf843a79d671363e149bfb",
+        "android_client_info": {
+          "package_name": "com.example.rolodex"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1052935113890-7orbsrcanfer6lbonbs98olsrfc5spqn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbYW8o9u_fchkAwXsku9X3q8xKr-wFQkk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1052935113890-7orbsrcanfer6lbonbs98olsrfc5spqn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1052935113890-8clvmba1au91f1m8de2oui27v0butr5g.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.rolodex"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
