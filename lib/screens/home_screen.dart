@@ -100,6 +100,17 @@ class _HomeScreenState extends State<HomeScreen> {
                 onPressed: _busy ? null : _upsertProfile,
                 child: const Text('Create/Upsert user profile'),
               ),
+              const SizedBox(height: 24),
+              ElevatedButton.icon(
+                onPressed: () async {
+                  final result = await Navigator.of(context).pushNamed('/scan');
+                  if (result is List<int>) {
+                    _showSnack('Scan accepted: ${result.length} bytes');
+                  }
+                },
+                icon: const Icon(Icons.document_scanner),
+                label: const Text('Scan Card'),
+              ),
               if (_busy) const Padding(
                 padding: EdgeInsets.only(top: 16.0),
                 child: CircularProgressIndicator(),
@@ -111,4 +122,3 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 }
-
